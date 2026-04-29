@@ -1,0 +1,193 @@
+{
+  "meta": {
+    "name": "Daily Reflection Tree",
+    "version": "1.0",
+    "axes": [
+      "Agency / Locus",
+      "Contribution / Entitlement",
+      "Radius / Altrocentrism"
+    ]
+  },
+  "nodes": [
+    {
+      "id": "A1Q1",
+      "type": "question",
+      "axis": "Agency / Locus",
+      "text": "When something failed today?",
+      "options": [
+        { "label": "Look for control", "next": "A1R1", "signal": "ownership" },
+        { "label": "Wait for direction", "next": "A1R1", "signal": "dependency" },
+        { "label": "Feel stuck", "next": "A1R1", "signal": "helplessness" },
+        { "label": "Adapt quickly", "next": "A1R1", "signal": "resilience" }
+      ]
+    },
+    {
+      "id": "A1R1",
+      "type": "reflection",
+      "axis": "Agency / Locus",
+      "text": "Your first instinct reveals how you locate control during difficulty.",
+      "next": "A1Q2"
+    },
+    {
+      "id": "A1Q2",
+      "type": "question",
+      "axis": "Agency / Locus",
+      "text": "How did you handle challenge?",
+      "options": [
+        { "label": "Took ownership", "next": "A1R2", "signal": "ownership" },
+        { "label": "Managed somehow", "next": "A1R2", "signal": "adaptation" },
+        { "label": "Avoided responsibility", "next": "A1R2", "signal": "avoidance" },
+        { "label": "Relied on others", "next": "A1R2", "signal": "dependency" }
+      ]
+    },
+    {
+      "id": "A1R2",
+      "type": "reflection",
+      "axis": "Agency / Locus",
+      "text": "Repeated choices shape your sense of agency more than isolated moments.",
+      "next": "A1Q3"
+    },
+    {
+      "id": "A1Q3",
+      "type": "question",
+      "axis": "Agency / Locus",
+      "text": "What shaped your outcome?",
+      "options": [
+        { "label": "My effort", "next": "A1R3", "signal": "internal" },
+        { "label": "Team circumstances", "next": "A1R3", "signal": "shared" },
+        { "label": "Luck", "next": "A1R3", "signal": "external" },
+        { "label": "External obstacles", "next": "A1R3", "signal": "constraint" }
+      ]
+    },
+    {
+      "id": "A1R3",
+      "type": "reflection",
+      "axis": "Agency / Locus",
+      "text": "Agency emerges from where you repeatedly locate control, responsibility, and possibility.",
+      "next": "A2Q1"
+    },
+
+    {
+      "id": "A2Q1",
+      "type": "question",
+      "axis": "Contribution / Entitlement",
+      "text": "Which moment best describes work today?",
+      "options": [
+        { "label": "Helped someone", "next": "A2R1", "signal": "service" },
+        { "label": "Shared knowledge", "next": "A2R1", "signal": "contribution" },
+        { "label": "Did assigned work", "next": "A2R1", "signal": "completion" },
+        { "label": "Expected appreciation", "next": "A2R1", "signal": "entitlement" }
+      ]
+    },
+    {
+      "id": "A2R1",
+      "type": "reflection",
+      "axis": "Contribution / Entitlement",
+      "text": "Contribution is measured not only by output, but by orientation toward others.",
+      "next": "A2Q2"
+    },
+    {
+      "id": "A2Q2",
+      "type": "question",
+      "axis": "Contribution / Entitlement",
+      "text": "When extra work appeared?",
+      "options": [
+        { "label": "Volunteered", "next": "A2R2", "signal": "initiative" },
+        { "label": "Helped if asked", "next": "A2R2", "signal": "cooperation" },
+        { "label": "Ignored it", "next": "A2R2", "signal": "detachment" },
+        { "label": "Felt unfair", "next": "A2R2", "signal": "resentment" }
+      ]
+    },
+    {
+      "id": "A2R2",
+      "type": "reflection",
+      "axis": "Contribution / Entitlement",
+      "text": "The spirit of contribution appears most clearly when effort is optional.",
+      "next": "A2Q3"
+    },
+    {
+      "id": "A2Q3",
+      "type": "question",
+      "axis": "Contribution / Entitlement",
+      "text": "What motivated you most?",
+      "options": [
+        { "label": "Creating value", "next": "A2R3", "signal": "purpose" },
+        { "label": "Finishing tasks", "next": "A2R3", "signal": "completion" },
+        { "label": "Recognition", "next": "A2R3", "signal": "validation" },
+        { "label": "Reward / credit", "next": "A2R3", "signal": "reward" }
+      ]
+    },
+    {
+      "id": "A2R3",
+      "type": "reflection",
+      "axis": "Contribution / Entitlement",
+      "text": "Contribution deepens when value creation matters more than credit.",
+      "next": "A3Q1"
+    },
+
+    {
+      "id": "A3Q1",
+      "type": "question",
+      "axis": "Radius / Altrocentrism",
+      "text": "During hardest moment who came first?",
+      "options": [
+        { "label": "Me", "next": "A3R1", "signal": "self" },
+        { "label": "Task", "next": "A3R1", "signal": "duty" },
+        { "label": "Team", "next": "A3R1", "signal": "collective" },
+        { "label": "Customer", "next": "A3R1", "signal": "service" }
+      ]
+    },
+    {
+      "id": "A3R1",
+      "type": "reflection",
+      "axis": "Radius / Altrocentrism",
+      "text": "Attention reveals what sits at the center of your concern.",
+      "next": "A3Q2"
+    },
+    {
+      "id": "A3Q2",
+      "type": "question",
+      "axis": "Radius / Altrocentrism",
+      "text": "What mattered most in your decisions?",
+      "options": [
+        { "label": "My comfort", "next": "A3R2", "signal": "comfort" },
+        { "label": "My goals", "next": "A3R2", "signal": "ambition" },
+        { "label": "Team success", "next": "A3R2", "signal": "shared_success" },
+        { "label": "Larger impact", "next": "A3R2", "signal": "purpose" }
+      ]
+    },
+    {
+      "id": "A3R2",
+      "type": "reflection",
+      "axis": "Radius / Altrocentrism",
+      "text": "Your radius of concern shapes the scale of your meaning.",
+      "next": "A3Q3"
+    },
+    {
+      "id": "A3Q3",
+      "type": "question",
+      "axis": "Radius / Altrocentrism",
+      "text": "What gives your work meaning?",
+      "options": [
+        { "label": "Personal growth", "next": "A3R3", "signal": "growth" },
+        { "label": "Salary / reward", "next": "A3R3", "signal": "reward" },
+        { "label": "Helping colleagues", "next": "A3R3", "signal": "care" },
+        { "label": "Serving something bigger", "next": "A3R3", "signal": "purpose" }
+      ]
+    },
+    {
+      "id": "A3R3",
+      "type": "reflection",
+      "axis": "Radius / Altrocentrism",
+      "text": "Meaning expands as the self becomes part of something larger.",
+      "next": "SUMMARY"
+    },
+
+    {
+      "id": "SUMMARY",
+      "type": "summary",
+      "text": "Daily reflection complete. Patterns across agency, contribution, and radius of concern have been mapped.",
+      "next": null
+    }
+  ]
+}
