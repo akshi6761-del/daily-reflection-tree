@@ -1,0 +1,246 @@
+flowchart LR
+
+subgraph ENTRY["🚪 Session Start"]
+direction TB
+START((🚀 START))
+OPEN[Good evening<br/>Let's reflect on your day]
+START --> OPEN
+end
+
+subgraph A1["🧠 AXIS 1 — AGENCY / LOCUS"]
+direction TB
+A1Q1{Q1: When something failed today?}
+
+A1A[Look for control]
+A1B[Wait for direction]
+A1C[Feel stuck]
+A1D[Adapt quickly]
+
+A1R1[Reflection on agency]
+A1Q2{Q2: How did you handle challenge?}
+
+A1E[ Took ownership ]
+A1F[ Managed somehow ]
+A1G[ Avoided responsibility ]
+A1H[ Relied on others ]
+
+A1R2[Second reflection on ownership]
+
+
+
+A1Q2 --> A1E
+A1Q2 --> A1F
+A1Q2 --> A1G
+A1Q2 --> A1H
+
+A1E --> A1R2
+A1F --> A1R2
+A1G --> A1R2
+A1H --> A1R2
+
+A1Q3{Q3: What shaped your outcome?}
+
+A1I[My effort]
+A1J[Team circumstances]
+A1K[Luck]
+A1L[External obstacles]
+
+A1R3[Final agency reflection]
+
+
+
+A1R2 --> A1Q3
+
+A1Q3 --> A1I
+A1Q3 --> A1J
+A1Q3 --> A1K
+A1Q3 --> A1L
+
+A1I --> A1R3
+A1J --> A1R3
+A1K --> A1R3
+A1L --> A1R3
+
+A1Q1 --> A1A
+A1Q1 --> A1B
+A1Q1 --> A1C
+A1Q1 --> A1D
+
+A1A --> A1R1
+A1B --> A1R1
+A1C --> A1R1
+A1D --> A1R1
+end
+
+subgraph A2["🤝 AXIS 2 — CONTRIBUTION"]
+direction TB
+A2Q1{Q1: Which moment best describes work today?}
+
+A2A[Helped someone]
+A2B[Shared knowledge]
+A2C[Did assigned work]
+A2D[Expected appreciation]
+
+A2R1[Reflection on contribution]
+
+A2Q2{Q2: When extra work appeared?}
+
+A2E[Volunteered]
+A2F[Helped if asked]
+A2G[Ignored it]
+A2H[Felt unfair]
+
+A2R2[Second contribution reflection]
+
+A2Q3{Q3: What motivated you most?}
+
+A2I[Creating value]
+A2J[Finishing tasks]
+A2K[Recognition]
+A2L[Reward / credit]
+
+A2R3[Final contribution reflection]
+
+
+A2R1 --> A2Q2
+
+A2Q2 --> A2E
+A2Q2 --> A2F
+A2Q2 --> A2G
+A2Q2 --> A2H
+
+A2E --> A2R2
+A2F --> A2R2
+A2G --> A2R2
+A2H --> A2R2
+
+A2R2 --> A2Q3
+
+A2Q3 --> A2I
+A2Q3 --> A2J
+A2Q3 --> A2K
+A2Q3 --> A2L
+
+A2I --> A2R3
+A2J --> A2R3
+A2K --> A2R3
+A2L --> A2R3
+
+A2Q1 --> A2A
+A2Q1 --> A2B
+A2Q1 --> A2C
+A2Q1 --> A2D
+
+A2A --> A2R1
+A2B --> A2R1
+A2C --> A2R1
+A2D --> A2R1
+end
+
+subgraph A3["🌍 AXIS 3 — RADIUS"]
+direction TB
+A3Q1{Q1: During hardest moment who came first?}
+
+A3A[Me]
+A3B[Task]
+A3C[Team]
+A3D[Customer]
+
+A3R1[Reflection on meaning]
+A3Q2{Q2: What mattered most in your decisions?}
+
+A3E[My comfort]
+A3F[My goals]
+A3G[Team success]
+A3H[Larger impact]
+
+A3R2[Second reflection on perspective]
+
+A3Q3{Q3: What gives your work meaning?}
+
+A3I[Personal growth]
+A3J[Salary / reward]
+A3K[Helping colleagues]
+A3L[Serving something bigger]
+
+A3R3[Final meaning reflection]
+A3R1 --> A3Q2
+
+A3Q2 --> A3E
+A3Q2 --> A3F
+A3Q2 --> A3G
+A3Q2 --> A3H
+
+A3E --> A3R2
+A3F --> A3R2
+A3G --> A3R2
+A3H --> A3R2
+
+A3R2 --> A3Q3
+
+A3Q3 --> A3I
+A3Q3 --> A3J
+A3Q3 --> A3K
+A3Q3 --> A3L
+
+A3I --> A3R3
+A3J --> A3R3
+A3K --> A3R3
+A3L --> A3R3
+
+A3Q1 --> A3A
+A3Q1 --> A3B
+A3Q1 --> A3C
+A3Q1 --> A3D
+
+A3A --> A3R1
+A3B --> A3R1
+A3C --> A3R1
+A3D --> A3R1
+end
+
+subgraph OUTPUT["⭐ FINAL"]
+direction TB
+SUM[Executive Summary]
+END((🏁 END))
+SUM --> END
+end
+
+OPEN --> A1Q1
+A1R1 --> A1Q2
+A1R2 --> A1Q3
+A1R3 --> A2Q1
+
+A2R1 --> A2Q2
+A2R2 --> A2Q3
+A2R3 --> A3Q1
+
+A3R1 --> A3Q2
+A3R2 --> A3Q3
+A3R3 --> SUM
+
+%% ---------- STYLE BLOCK ----------
+
+classDef start fill:#0f766e,color:#ffffff,stroke:#14b8a6,stroke-width:2px;
+classDef question fill:#6d28d9,color:#ffffff,stroke:#a78bfa,stroke-width:2px;
+classDef good fill:#15803d,color:#ffffff,stroke:#4ade80,stroke-width:2px;
+classDef neutral fill:#b45309,color:#ffffff,stroke:#fbbf24,stroke-width:2px;
+classDef bad fill:#b91c1c,color:#ffffff,stroke:#f87171,stroke-width:2px;
+classDef reflection fill:#1d4ed8,color:#ffffff,stroke:#93c5fd,stroke-width:2px;
+classDef summary fill:#ca8a04,color:#ffffff,stroke:#fde047,stroke-width:2px;
+classDef finish fill:#374151,color:#ffffff,stroke:#9ca3af,stroke-width:2px;
+
+class START start;
+
+class A1Q1,A1Q2,A1Q3,A2Q1,A2Q2,A2Q3,A3Q1,A3Q2,A3Q3 question;
+
+class A1A,A1D,A1E,A2A,A2B,A2E,A2I,A3C,A3D,A3G,A3H,A3K,A3L good;
+
+class A1B,A1F,A1J,A2C,A2F,A2J,A3B,A3F,A3I neutral;
+
+class A1C,A1G,A1H,A1K,A1L,A2D,A2G,A2H,A2K,A2L,A3A,A3E,A3J bad;
+
+class A1R1,A1R2,A1R3,A2R1,A2R2,A2R3,A3R1,A3R2,A3R3 reflection;
+
+class SUM summary;
+class END finish;
